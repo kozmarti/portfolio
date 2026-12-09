@@ -7,7 +7,8 @@
   "tools": [
     "Python",
     "Django",
-    "DjangoRESTframework"
-    ],
+    "DjangoRESTframework",
+    "Docker"
+  ],
   "type": "API REST (& Chill 🍺)"
 }

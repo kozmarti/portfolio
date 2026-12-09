@@ -18,6 +18,7 @@ import {
   DjangoRestFrameworkIcon,
   PostgreSQLIcon,
   MongoDBIcon,
+  ClaudeIcon,
 } from '../utils/icons'
 
 // Project Data
@@ -136,6 +137,11 @@ export const serviceData = [
       title: 'MongoDB',
       shortDescription: 'Designing flexible, high-performance NoSQL databases with MongoDB for modern applications.',
     },
+    {
+      icon: ClaudeIcon,
+      title: 'AI-Assisted Development',
+      shortDescription: 'Using AI coding agents like Claude Code to plan, build, test and review code faster, while keeping it clean and maintainable.',
+    },
     
   ];
   
@@ -185,6 +191,10 @@ export const skillList = [
     name: 'MongoDB',
     icon: MongoDBIcon,
   },
+  {
+    name: 'AI-Assisted Development',
+    icon: ClaudeIcon,
+  },
 
 ]
 
@@ -207,6 +217,7 @@ const iconMap: Record<string, typeof ReactIcon> = {
   "Flask": FlaskIcon,
   "FastAPI": FastApiIcon,
   "Docker": DockerIcon,
+  "Claude": ClaudeIcon,
 }
 
 export function getSkillIconByName(name: string): string {

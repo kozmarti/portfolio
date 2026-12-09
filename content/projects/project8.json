@@ -1,5 +1,5 @@
 {
-  "priority": 2,
+  "priority": 1,
   "title": "Hexagonal Ski Rental",
   "shortDescription": "A ski and snowboard rental app for a winter-season shop, built with Django on a hexagonal (ports and adapters) architecture. Staff manage inventory, get size and range recommendations, price rentals, track returns and maintenance, and scan QR stickers. The business core knows nothing about Django: it runs on PostgreSQL or MongoDB without a line changed, and is reachable from web pages, a CLI, CSV import and a JSON API.",
   "cover": "/projects/hexagonal-ski-rental.png",

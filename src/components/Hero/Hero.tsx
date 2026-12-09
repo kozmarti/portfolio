@@ -7,7 +7,7 @@ import Ellipse from './Ellipse'
 
 const Hero = () => {
   const ellipseRef = useRotatingAnimation()
-  const role = useRoleSwitcher({ roles: ['FULLSTACK DEVELOPER', 'PYTHON DEVELOPER', 'JAVASCRIPT DEVELOPER'] })
+  const role = useRoleSwitcher({ roles: ['FULLSTACK DEVELOPER', 'SOFTWARE ENGINEER', 'PYTHON DEVELOPER'] })
 
   return (
     <section className="bg-primary bg-small-glow bg-small-glow-position md:bg-large-glow-position lg:bg-large-glow min-h-[calc(dvh-4rem)] bg-no-repeat">

@@ -19,6 +19,7 @@ import {
   PostgreSQLIcon,
   MongoDBIcon,
   ClaudeIcon,
+  HtmxIcon,
 } from '../utils/icons'
 
 // Project Data
@@ -218,6 +219,7 @@ const iconMap: Record<string, typeof ReactIcon> = {
   "FastAPI": FastApiIcon,
   "Docker": DockerIcon,
   "Claude": ClaudeIcon,
+  "HTMX": HtmxIcon,
 }
 
 export function getSkillIconByName(name: string): string {

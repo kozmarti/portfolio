@@ -1,0 +1,13 @@
+{
+  "priority": 3,
+  "title": "hxagent",
+  "shortDescription": "A pluggable chat frontend for any LangGraph AI agent, built with FastAPI, HTMX and Server-Sent Events, with no JavaScript framework. It streams answers token by token, supports human-in-the-loop approvals, shows tool calls, handles image and PDF uploads, and keeps conversation history.",
+  "cover": "/projects/hxagent-hitl.jpg",
+  "githubLink": "https://github.com/kozmarti/hxagent",
+  "type": "AI Agent Chat UI 🤖",
+  "tools": [
+    "Python",
+    "FastAPI",
+    "HTMX"
+  ]
+}

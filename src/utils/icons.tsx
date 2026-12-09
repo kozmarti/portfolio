@@ -23,6 +23,7 @@ import DjangoRestFrameworkIcon from '../assets/icons/django-rest.svg'
 import MongoDBIcon from '../assets/icons/mongoDB.svg'
 import PostgreSQLIcon from '../assets/icons/PostgresSQL.svg'
 import ClaudeIcon from '../assets/icons/claude.svg'
+import HtmxIcon from '../assets/icons/htmx.svg'
 
 const PreviewIcon: FC<SVGProps<SVGSVGElement>> = (props) => {
   return (
@@ -334,6 +335,7 @@ export {
   FastApiIcon,
   FlaskIcon,
   GithubIcon,
+  HtmxIcon,
   Instagram,
   JavaScriptIcon,
   Likes,

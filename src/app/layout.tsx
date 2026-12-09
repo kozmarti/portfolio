@@ -12,7 +12,7 @@ const firaCode = Fira_Code({ subsets: ['latin'], weight: ['300', '400', '500', '
 const title = 'Marta Kozma | Full-Stack Web Developer in Bordeaux, France'
 
 const description =
-    "Full-stack developer and software engineer in Bordeaux: JavaScript, React, Next.js, Python, Django, Flask and FastAPI. I build responsive, scalable web and mobile apps."
+    "Python software engineer building robust back ends, APIs and databases, and delivering complete full-stack web applications, including AI-powered features."
 const url = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {

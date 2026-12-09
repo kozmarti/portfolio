@@ -1,3 +1,3 @@
-import HeroImage from '../assets/images/profil_photo_new.jpeg'
+import HeroImage from '../assets/images/profile_photo_2026.png'
 
 export { HeroImage }

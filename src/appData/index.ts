@@ -79,6 +79,46 @@ export const projects = [
 // Service Data
 export const serviceData = [
     {
+      icon: PythonIcon,
+      title: 'Python',
+      shortDescription: 'Writing clean, efficient Python code for web and AI applications.',
+    },
+    {
+      icon: DjangoIcon,
+      title: 'Django',
+      shortDescription: 'Creating scalable and secure web applications using Django.',
+    },
+    {
+      icon: DjangoRestFrameworkIcon,
+      title: 'Django REST Framework',
+      shortDescription: 'Building robust REST APIs for web and mobile applications.',
+    },
+    {
+      icon: FastApiIcon,
+      title: 'FastAPI',
+      shortDescription: 'Designing high-performance APIs with FastAPI for modern applications.',
+    },
+    {
+      icon: FlaskIcon,
+      title: 'Flask',
+      shortDescription: 'Developing lightweight and fast web applications using Flask.',
+    },
+    {
+      icon: DockerIcon,
+      title: 'Docker & Containerization',
+      shortDescription: 'Streamlining development and deployment using Docker containers.',
+    },
+    {
+      icon: PostgreSQLIcon,
+      title: 'PostgreSQL',
+      shortDescription: 'Building robust, scalable, and secure relational databases with PostgreSQL.',
+    },
+    {
+      icon: MongoDBIcon,
+      title: 'MongoDB',
+      shortDescription: 'Designing flexible, high-performance NoSQL databases with MongoDB for modern applications.',
+    },
+    {
       icon: JavaScriptIcon,
       title: 'JavaScript',
       shortDescription: 'Creating dynamic and interactive web applications using JavaScript.',
@@ -99,46 +139,6 @@ export const serviceData = [
       shortDescription: 'Building modern, high-performance web applications with Next.js for both client and server-side rendering.',
     },
     {
-      icon: PythonIcon,
-      title: 'Python',
-      shortDescription: 'Writing clean, efficient Python code for web and AI applications.',
-    },
-    {
-      icon: DjangoIcon,
-      title: 'Django',
-      shortDescription: 'Creating scalable and secure web applications using Django.',
-    },
-    {
-      icon: DjangoRestFrameworkIcon,
-      title: 'Django REST Framework',
-      shortDescription: 'Building robust REST APIs for web and mobile applications.',
-    },
-    {
-      icon: FlaskIcon,
-      title: 'Flask',
-      shortDescription: 'Developing lightweight and fast web applications using Flask.',
-    },
-    {
-      icon: FastApiIcon,
-      title: 'FastAPI',
-      shortDescription: 'Designing high-performance APIs with FastAPI for modern applications.',
-    },
-    {
-      icon: DockerIcon,
-      title: 'Docker & Containerization',
-      shortDescription: 'Streamlining development and deployment using Docker containers.',
-    },
-    {
-      icon: PostgreSQLIcon,
-      title: 'PostgreSQL',
-      shortDescription: 'Building robust, scalable, and secure relational databases with PostgreSQL.',
-    },
-    {
-      icon: MongoDBIcon,
-      title: 'MongoDB',
-      shortDescription: 'Designing flexible, high-performance NoSQL databases with MongoDB for modern applications.',
-    },
-    {
       icon: ClaudeIcon,
       title: 'AI-Assisted Development',
       shortDescription: 'Using AI coding agents like Claude Code to plan, build, test and review code faster, while keeping it clean and maintainable.',
@@ -148,6 +148,34 @@ export const serviceData = [
   
 
 export const skillList = [
+  {
+    name: 'Python',
+    icon: PythonIcon,
+  },
+  {
+    name: 'Django / Django REST Framework',
+    icon: DjangoIcon,
+  },
+  {
+    name: 'FastAPI',
+    icon: FastApiIcon,
+  },
+  {
+    name: 'Flask',
+    icon: FlaskIcon,
+  },
+  {
+    name: 'Docker',
+    icon: DockerIcon,
+  },
+  {
+    name: 'PostgreSQL',
+    icon: PostgreSQLIcon,
+  },
+  {
+    name: 'MongoDB',
+    icon: MongoDBIcon,
+  },
   {
     name: 'JavaScript',
     icon: JavaScriptIcon,
@@ -163,34 +191,6 @@ export const skillList = [
   {
     name: 'Next.js',
     icon: NextjsIcon,
-  },
-  {
-    name: 'Python',
-    icon: PythonIcon,
-  },
-  {
-    name: 'Django / Django REST Framework',
-    icon: DjangoIcon,
-  },
-  {
-    name: 'Flask',
-    icon: FlaskIcon,
-  },
-  {
-    name: 'FastAPI',
-    icon: FastApiIcon,
-  },
-  {
-    name: 'Docker',
-    icon: DockerIcon,
-  },
-  {
-    name: 'PostgreSQL',
-    icon: PostgreSQLIcon,
-  },
-  {
-    name: 'MongoDB',
-    icon: MongoDBIcon,
   },
   {
     name: 'AI-Assisted Development',
